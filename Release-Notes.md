@@ -1,4 +1,4 @@
-h1. Release Notes
+# Release Notes
 
 * [[Release Notes 3.17.04]] -- 2022-05-12 -- Diff from v3_17_03
 * [[Release Notes 3.17.03]] -- 2021-09-03 -- Diff from v3_17_01
