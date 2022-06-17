@@ -36,7 +36,7 @@
     Summary:        Logging tool that allows fast and/or slow logging, dyamically
 
     License:        Fermilab
-    URL:            https://cdcvs.fnal.gov/redmine/projects/trace
+    URL:            https://github.com/art-daq/trace
     Source0:        http://scisoft.fnal.gov/scisoft/packages/TRACE/v3_13_09/TRACE-3.13.09-slf7-x86_64.tar.bz2
 
     BuildRequires:  gcc

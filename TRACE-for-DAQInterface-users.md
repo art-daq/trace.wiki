@@ -67,7 +67,7 @@ this means is, in the Bash code above, TRACE statements with name
 “CommandableFragmentGenerator” and level 15 would get saved to a buffer
 during a DAQ run. If you look at line 615 of the
 CommandableFragmentGenerator source code,  
-https://cdcvs.fnal.gov/redmine/projects/artdaq/repository/entry/artdaq/Application/CommandableFragmentGenerator.cc?utf8=✓&rev=v3_00_03a
+https://github.com/art-daq/artdaq/repository/entry/artdaq/Application/CommandableFragmentGenerator.cc?utf8=✓&rev=v3_00_03a
 , you’ll see
 
     TLOG_ARB(15, "CommandableFragmentGenerator") << "getDataBufferStats: Calculating buffer size" << TLOG_ENDL;

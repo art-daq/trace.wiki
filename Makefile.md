@@ -16,7 +16,7 @@ Using script commands (from home directory):
 
     rpmdev-setuptree
 
-    wget https://cdcvs.fnal.gov/redmine/projects/trace/repository/svn/raw/trunk/rpm/TRACE.spec -O ~/rpmbuild/SPECS/TRACE.spec
+    wget https://github.com/art-daq/trace/repository/svn/raw/trunk/rpm/TRACE.spec -O ~/rpmbuild/SPECS/TRACE.spec
 
     svn export https://cdcvs.fnal.gov/subversion/trace-svn/trunk trace-v3 | tail
 

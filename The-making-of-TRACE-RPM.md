@@ -55,7 +55,7 @@ Done.-
 -   Download and run the script of the latest version of TRACE from
     Fermilab Redmine (by copying this code line):  
     sh -c “$(curl -fsSL
-    https://cdcvs.fnal.gov/redmine/projects/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh)”
+    https://github.com/art-daq/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh)”
 
 ### Tarball
 
@@ -117,21 +117,21 @@ run to completion in order to build the binary.
 
 ### Get the “create rpms” script
 
-    wget    https://cdcvs.fnal.gov/redmine/projects/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh
+    wget    https://github.com/art-daq/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh
     chmod +x trace_rpms_from_repo.sh
     ./trace_rpms_from_repo.sh
 
   
 OR
 
-    curl -O https://cdcvs.fnal.gov/redmine/projects/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh
+    curl -O https://github.com/art-daq/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh
     chmod +x trace_rpms_from_repo.sh
     ./trace_rpms_from_repo.sh
 
   
 OR
 
-    sh -c "$(curl -fsSL https://cdcvs.fnal.gov/redmine/projects/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh)"
+    sh -c "$(curl -fsSL https://github.com/art-daq/trace/repository/svn/raw/trunk/script/trace_rpms_from_repo.sh)"
 
   
 OR (Is a kerberos login needed to export?)
@@ -143,6 +143,6 @@ OR (Is a kerberos login needed to export?)
 ### Learn about [[Makefile]]
 
 Public access (via git only): git clone
-http://cdcvs.fnal.gov/projects/trace-git  
+https://github.com/art-daq/trace.git  
 or svn: svn export http://cdcvs.fnal.gov/subversion/trace-svn/trunk/
 trace

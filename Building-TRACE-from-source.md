@@ -11,7 +11,7 @@ Release versions of TRACE:
 <pre>
 
 cd /working/dir  
-git clone http://cdcvs.fnal.gov/projects/trace-git trace
+git clone https://github.com/art-daq/trace.git trace
 
 </pre>
 
@@ -20,7 +20,7 @@ Or, if you’re a developer on the project (with kerberos access):
 <pre>
 
 cd /working/dir  
-git clone ssh://p-trace@cdcvs.fnal.gov/cvs/projects/trace-git trace
+git clone https://github.com/art-daq/trace.git trace
 
 </pre>
 
@@ -87,7 +87,7 @@ Note: On scisoftportal.fnal.gov, the path to the packages is
 ## Set up artdaq_dependencies project
 
 1.  Check out the artdaq-utilities repository - git clone
-    ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities
+    https://github.com/art-daq/artdaq_utilities.git
 2.  Edit for_jenkins/artdaq_dependencies-cfg-3.00.03, updating TRACE and
     cetmodules versions to match those declared in TRACE’s
     CMakeLists.txt
