@@ -33,6 +33,7 @@ updates, etc):
     # Prepare the git repository, using the strategy here: http://goo.gl/kYYTNf
     cd /your/working/directory
     git clone https://github.com/art-daq/trace.git trace-combined
+    # or git clone ssh://git@github.com/art-daq/trace.git trace-combined
     cd trace-combined
     rm -rf * .gitignore .clang-format
 
