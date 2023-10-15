@@ -42,7 +42,7 @@ updates, etc):
     : OR, if you need to update the release
     svn co svn+ssh://p-trace@cdcvs.fnal.gov/cvs/projects/trace-svn/trunk .
     # sed -i -e "s/parent TRACE .*/parent TRACE $release/" ups/product_deps # For pre-v3_14_00 releases
-    sed -i -e "s/TRACE VERSION .*/TRACE VERSION $dot_release)/" CMakeLists.txt # For post-v3_14_00 releases
+    sed -i -e "s/TRACE VERSION[^)]*/TRACE VERSION $dot_release/" CMakeLists.txt # For post-v3_14_00 releases
     svn ci -m"TRACE release $release"
     : .svn directory is currently in .gitignore
 
